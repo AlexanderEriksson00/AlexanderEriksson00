@@ -12,9 +12,8 @@ Här lägger jag upp det jag bygger och lär mig i mitt hemmalabb.
 - **Microsoft 365:** Intune, Autopilot, Exchange, SharePoint
 
 ### Just nu
-- 📘 Pluggar AZ-104 (Azure Administrator)
-- 🧪 Bygger ut mitt AD-labb med en andra DC och WSUS
-- 🎯 Siktar på moln och IT-säkerhet
+- Bygger ut mitt AD-labb med en andra DC och WSUS
+- Siktar på moln och IT-säkerhet
 
 ### Certifieringar och kurser
 - Microsoft MS-100
