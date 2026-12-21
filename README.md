@@ -12,7 +12,7 @@ Här lägger jag upp det jag bygger och lär mig i mitt hemmalabb.
 - **Microsoft 365:** Intune, Autopilot, Exchange, SharePoint
 
 ### Just nu
-- Bygger ut mitt AD-labb med en andra DC och WSUS
+- Bygger ut min labbmiljö
 - Siktar på moln och IT-säkerhet
 
 ### Certifieringar och kurser
